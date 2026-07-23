@@ -1,0 +1,5 @@
+# Logs contain your friend list — never commit them
+unfriend_log_*.txt
+
+__pycache__/
+*.pyc
