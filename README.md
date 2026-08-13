@@ -96,6 +96,6 @@ It only calls Roblox's own public API (the same call the "Unfriend" button makes
 **Can removed friends be restored?**
 No. Unfriending is immediate and there is no undo — you would have to send a new friend request. That's what the dry-run and the keep list are for.
 
-# IA
+# AI usage
 
 This repository was corrected by Claude (README.md and Codebase).
